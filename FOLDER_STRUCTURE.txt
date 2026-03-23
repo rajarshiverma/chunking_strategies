@@ -1,0 +1,78 @@
+📦 chunking_strategies/
+│
+├── 📄 README.md                          ← START HERE!
+├── 📄 QUICK_COMPARISON.md                ← See all strategies compared
+├── 📄 STANDALONE_GUIDE.md                ← Copy-paste instructions
+├── 📄 PROJECT_SUMMARY.md                 ← Complete overview
+├── 📄 examples.py                        ← Working code examples
+├── 📄 requirements.txt                   ← Core dependencies
+├── 📄 __init__.py                        ← Package initialization
+│
+├── 📁 fixed_size/                        ← Strategy 1: Fixed character/token count
+│   ├── 📄 chunker.py                     │  Full implementation
+│   ├── ⭐ standalone.py                  │  Copy-paste ready!
+│   ├── 📖 README.md                      │  Examples with sample I/O
+│   ├── 🧪 test_chunker.py               │  Unit tests
+│   ├── 📋 requirements.txt               │  tiktoken, pypdf
+│   └── 📄 __init__.py
+│
+├── 📁 recursive/                         ← Strategy 2: Paragraph-aware (RECOMMENDED)
+│   ├── 📄 chunker.py
+│   ├── ⭐ standalone.py                  │  Copy-paste ready!
+│   ├── 📖 README.md
+│   ├── 🧪 test_chunker.py
+│   ├── 📋 requirements.txt               │  pypdf
+│   └── 📄 __init__.py
+│
+├── 📁 semantic/                          ← Strategy 3: Topic-based grouping
+│   ├── 📄 chunker.py
+│   ├── ⭐ standalone.py                  │  Copy-paste ready!
+│   ├── 📖 README.md
+│   ├── 🧪 test_chunker.py
+│   ├── 📋 requirements.txt               │  sentence-transformers, scikit-learn
+│   └── 📄 __init__.py
+│
+├── 📁 document_based/                    ← Strategy 4: Pages/sections/headers
+│   ├── 📄 chunker.py
+│   ├── 📖 README.md
+│   ├── 🧪 test_chunker.py
+│   ├── 📋 requirements.txt               │  pypdf
+│   └── 📄 __init__.py
+│
+├── 📁 metadata_rich/                     ← Strategy 5: Page numbers + citations (NEW!)
+│   ├── 📄 chunker.py
+│   ├── ⭐ standalone.py                  │  Copy-paste ready!
+│   ├── 📖 README.md
+│   ├── 🧪 test_chunker.py
+│   ├── 📋 requirements.txt               │  pypdf
+│   └── 📄 __init__.py
+│
+├── 📁 table_chunking/                    ← Strategy 6: Table extraction
+│   ├── 📄 chunker.py
+│   ├── ⭐ standalone.py                  │  Copy-paste ready!
+│   ├── 📖 README.md
+│   ├── 🧪 test_chunker.py
+│   ├── 📋 requirements.txt               │  pdfplumber
+│   └── 📄 __init__.py
+│
+├── 📁 code_chunking/                     ← Strategy 7: Code parsing (Python/JS/Java/C++)
+│   ├── 📄 chunker.py
+│   ├── ⭐ standalone.py                  │  Copy-paste ready!
+│   ├── 📖 README.md
+│   ├── 🧪 test_chunker.py
+│   ├── 📋 requirements.txt               │  pypdf
+│   └── 📄 __init__.py
+│
+└── 📁 docling/                           ← Strategy 8: Advanced document parsing
+    ├── 📄 chunker.py
+    ├── 📖 README.md
+    ├── 🧪 test_chunker.py
+    ├── 📋 requirements.txt               │  docling, pandas
+    └── 📄 __init__.py
+
+
+KEY:
+⭐ = Copy-paste ready standalone functions
+📖 = Concise README with sample input/output
+🧪 = Unit tests
+📋 = Dependencies
